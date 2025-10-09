@@ -1,0 +1,198 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+/* --- Navigation Bar --- */
+nav {
+  position: fixed;
+  top: 15px; /* gives small gap from top of screen */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%; /* smaller width for modern look */
+  max-width: 1200px; /* keeps it neat on large screens */
+  background: rgba(255, 255, 255, 0.15); /* transparent glass look */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  border-radius: 15px; /* rounded corners */
+  z-index: 1000;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px); /* smooth blur behind navbar */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo */
+nav .logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Nav Links */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00c6ff;
+}
+
+/* --- When Scrolled --- */
+nav.scrolled {
+  background: rgba(34, 34, 34, 0.5); /* semi-transparent dark shade */
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  top: 0; /* sticks to top when scrolled */
+  width: 100%; /* expands slightly on scroll for clean transition */
+  border-radius: 0;
+}
+
+
+body {
+  scroll-behavior: smooth;
+  padding-top: 80px; /* pushes content below navbar height */
+}
+
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+   background-color: #4ED7F1;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 1.2rem;
+}
+
+.hero .btn {
+  background: white;
+  color: #0072ff;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s, color 0.3s;
+}
+
+.hero .btn:hover {
+  background: #0072ff;
+  color: white;
+}
+
+/* About Section */
+.about {
+  padding: 80px 20px;
+  background-color: #d8e9f2;
+  text-align: center;
+}
+
+/* Services Section */
+.services {
+  background-color:#A8F1FF;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.service-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.service-box {
+  background: rgb(49, 169, 188);
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Section */
+.contact {
+  padding: 80px 20px;
+  background: #f1f1f1;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background-color:#FFFA8D;
+  color: rgba(19, 42, 222, 0.351);
+  text-align: center;
+  padding: 15px;
+}
+
+/* ✅ RESPONSIVE DESIGN FOR MOBILE */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+    gap: 10px;
+  }
+
+  nav ul li {
+    width: 100%;
+  }
+
+  nav ul li a {
+    display: block;
+    padding: 8px 0;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .service-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-box {
+    width: 80%;
+  }
+}
+
